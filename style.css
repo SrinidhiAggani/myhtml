@@ -1,0 +1,18 @@
+body{
+    color:red;
+    font-style: georgia;
+    font-size: 43px;
+    font-weight: 600;
+    background-color: rgb(177, 237, 237);
+}
+h1{
+    text-align: center;
+    color: rgb(208, 159, 167);
+    font-style:helvetica;
+    font-size: 100px;
+}
+h2{
+    color:rgb(147, 205, 71);
+    font-style: arial;
+    font-size: 70px;
+}
